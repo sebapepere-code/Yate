@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+
+# Agentes y herramientas internas de Claude
+.agents/
+.claude/
+.mcp.json
+
+# Otros proyectos en este directorio (no son ZENITH)
+reccioppe-v.f.01/
+reccioppe-site/
+cards-section/
+hyperframes/
+assets/
+video-use/
+reccioppe.html
+canva-embed.html
+extract.js
+skills-lock.json
+
+# Documentos internos
+GUIA-LANDING-PREMIUM.md
+13 instrucciones para ahorrar tokens en Claude y Claude Code.md
+CLAUDE (2).md
